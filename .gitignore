@@ -1,0 +1,12 @@
+.env
+.env.*
+*.pem
+*.key
+.ssh/
+.fly/
+*.bak
+*.before-*
+*.original
+*.log
+*.tar.gz
+*.sha256

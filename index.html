@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+    <meta name="description"
+          content="Cloud computing and Linux learning lab">
+    <title>Cloud Computing Learning Lab</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="brand" href="#">CLOUD LAB</a>
+        <a href="#infrastructure">Infrastructure</a>
+        <a href="#learning">Learning</a>
+        <a href="#maintenance">Maintenance</a>
+        <button id="theme" aria-label="Toggle color theme">
+            Light / Dark
+        </button>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <p class="eyebrow">CLOUD COMPUTING LEARNING LAB</p>
+        <h1>Learn. Build. Deploy.</h1>
+        <p class="intro">
+            A hands-on learning environment dedicated to
+            Linux, cloud computing, networking,
+            containerization and cybersecurity.
+        </p>
+        <a class="button" href="#learning">Explore learning modules</a>
+    </section>
+
+    <section id="infrastructure">
+        <h2>Cloud infrastructure</h2>
+
+        <div class="stats">
+            <article><small>Cloud provider</small><h3>Fly.io</h3></article>
+            <article><small>Operating system</small><h3>Alpine Linux</h3></article>
+            <article><small>Web server</small><h3>Nginx</h3></article>
+            <article><small>Architecture</small><h3>x86_64</h3></article>
+            <article><small>Memory</small><h3>256 MB</h3></article>
+            <article><small>Processor</small><h3>1 shared vCPU</h3></article>
+        </div>
+
+        <h3>Application architecture</h3>
+
+        <div class="architecture">
+            <div>Internet users</div>
+            <span>↓</span>
+            <div>DuckDNS — DNS resolution</div>
+            <span>↓</span>
+            <div>Fly.io — HTTPS / TLS proxy</div>
+            <span>↓</span>
+            <div>Alpine Linux — Nginx</div>
+        </div>
+    </section>
+
+    <section id="learning">
+        <h2>Learning modules</h2>
+        <input id="search" type="search"
+               aria-label="Search learning modules"
+               placeholder="Search learning modules">
+
+        <div class="modules" id="modules">
+
+            <article>
+                <h3>Linux Administration</h3>
+                <p>Package management, processes, permissions,
+                   filesystems and system administration.</p>
+                <a href="https://wiki.alpinelinux.org/">
+                    Alpine Linux documentation
+                </a>
+            </article>
+
+            <article>
+                <h3>Docker Containers</h3>
+                <p>Dockerfiles, images, container builds
+                   and application deployments.</p>
+                <a href="https://docs.docker.com/">
+                    Docker documentation
+                </a>
+            </article>
+
+            <article>
+                <h3>Nginx Web Server</h3>
+                <p>Web hosting, virtual hosts, reverse proxies
+                   and web server configuration.</p>
+                <a href="https://nginx.org/en/docs/">
+                    Nginx documentation
+                </a>
+            </article>
+
+            <article>
+                <h3>Cloud Computing</h3>
+                <p>Cloud machines, resource allocation,
+                   application scaling and cost management.</p>
+                <a href="https://fly.io/docs/">
+                    Fly.io documentation
+                </a>
+            </article>
+
+            <article>
+                <h3>Networking and DNS</h3>
+                <p>IPv4, IPv6, DNS records, ports,
+                   domain names and network services.</p>
+                <a href="https://www.duckdns.org/">
+                    DuckDNS
+                </a>
+            </article>
+
+            <article>
+                <h3>Cybersecurity</h3>
+                <p>HTTPS, TLS certificates, security headers,
+                   access controls and security updates.</p>
+                <a href="https://owasp.org/">
+                    OWASP resources
+                </a>
+            </article>
+
+            <article>
+                <h3>Backup and Recovery</h3>
+                <p>Automated backups, compression, checksums,
+                   retention and disaster recovery.</p>
+            </article>
+
+            <article>
+                <h3>Automation</h3>
+                <p>Bash scripting, cron jobs, automated
+                   maintenance and system monitoring.</p>
+            </article>
+
+        </div>
+        <p id="no-results" hidden>No matching modules found.</p>
+    </section>
+
+    <section id="maintenance">
+        <h2>Maintenance and security</h2>
+
+        <div class="modules">
+            <article>
+                <h3>System updates</h3>
+                <p>Monday, Wednesday and Friday.</p>
+                <p>Scheduled for 3:00 AM Eastern Time.</p>
+            </article>
+
+            <article>
+                <h3>Automated backups</h3>
+                <p>Daily at 4:00 AM Eastern Time.</p>
+                <p>30-day retention with SHA-256 verification.</p>
+            </article>
+
+            <article>
+                <h3>Energy and cost efficiency</h3>
+                <p>Automatic machine startup and idle shutdown
+                   to reduce unnecessary resource usage.</p>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>Cloud Computing Learning Lab — 2026</p>
+    <p>Powered by Linux, Docker, Nginx and Fly.io.</p>
+</footer>
+
+</body>
+</html>
